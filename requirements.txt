@@ -1,0 +1,10 @@
+# Runtime dependencies. The spaCy model is installed separately by setup.sh:
+#   python -m spacy download en_core_web_lg
+presidio-analyzer>=2.2
+spacy>=3.7
+pyobjc-framework-Cocoa>=10.0
+pyperclip>=1.8
+
+# spaCy's CLI imports these; install explicitly in case the resolver skips them.
+click>=8.1
+typer>=0.9

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "companion-ai"
+version = "0.1.0"
+description = "A local macOS menu-bar toolbox for working with LLMs. First tool: a PII sanitizer."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "presidio-analyzer>=2.2",
+    "spacy>=3.7",
+    "pyobjc-framework-Cocoa>=10.0",
+    "pyperclip>=1.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+companion-ai = "companion_ai.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Packaging artifacts
+*.dmg
+packaging/dist/
+
+# macOS
+.DS_Store
+
+# App runtime data
+debug.log
